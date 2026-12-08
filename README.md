@@ -2,6 +2,8 @@
 
 A command-line tool that composites separate foreground and background images into mathematically accurate superellipse (`|x|^n + |y|^n = 1`) squircle icons with Belle UI-style vertical lighting, clay inner border shadows, and foreground drop shadows.
 
+*This tool was 100% vibeslopped by Google Search AI Mode*
+
 ## Features
 
 - **Exact Superellipse Masking:** Uses 4x supersampled anti-aliasing and a configurable exponent (`-n`) to produce smooth, bowed-out squircle edges rather than standard rounded rectangles.
